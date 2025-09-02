@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Exemplo HTML - Tema Jordan</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Cabeçalho -->
+  <header> 
+    <h1>Bem-vindos ao Exemplo de Tags HTML</h1>
+    <nav>
+      <ul>
+        <li><a href="#textos">Textos</a></li>
+        <li><a href="#listas">Listas</a></li>
+        <li><a href="#imagens">Imagens</a></li>
+        <li><a href="#tabelas">Tabelas</a></li>
+        <li><a href="#formulario">Formulários</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Main -->
+  <main>
+    <!-- Seção Textos -->
+    <section id="textos">
+      <h2>1. Textos e Estrutura</h2>
+      <p>
+        Este é um parágrafo simples com uma
+        <strong>palavra em negrito</strong> e outra em <em>itálico</em>.
+        Também podemos usar <b>negrito visual</b> e <i>itálico visual</i>.
+      </p>
+      <h3>Quebra de linha e linha horizontal</h3>
+      <p>Texto antes do <br>quebra de linha.</p>
+      <hr>
+      <p>Linha horizontal separando conteúdo.</p>
+      <h3>Exemplo de código</h3>
+      <code>&lt;div&gt;Exemplo de div&lt;/div&gt;</code>
+    </section>
+
+    <!-- Listas -->
+    <section id="listas">
+      <h2>2. Listas</h2>
+      <h3>Lista não ordenada:</h3>
+      <ul>
+        <li>Air Jordan</li>
+        <li>Air Force 1</li>
+        <li>Dunk Low</li>
+      </ul>
+
+      <h3>Lista ordenada:</h3>
+      <ol>
+        <li>Nike Air Max</li>
+        <li>Nike SB</li>
+        <li>Jordan Retro</li>
+      </ol>
+    </section>
+
+    <!-- Imagens e Links -->
+    <section id="imagens">
+      <h2>3. Imagens e Links</h2>
+      <p>
+        Um link para a <a href="https://www.nike.com.br/" target="_blank" rel="noopener noreferrer">Nike</a>
+      </p>
+
+      <a href="https://www.nike.com.br/sc/jordan" target="_blank">
+        <img src="image.png" alt="Imagem de um Jordan Nike">
+      </a>
+    </section>
+
+    <!-- Tabelas -->
+    <section id="tabelas">
+      <h2>4. Tabelas</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Nome</th>
+            <th>Idade</th>
+            <th>Cidade</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Pedro</td>
+            <td>16</td>
+            <td>Florianópolis</td>
+          </tr>
+          <tr>
+            <td>Eduarda</td>
+            <td>16</td>
+            <td>Florianópolis</td>
+          </tr>
+        </tbody>
+        <tfoot>
+          <tr>
+            <td colspan="3">Rodapé da tabela</td>
+          </tr>
+        </tfoot>
+      </table>
+    </section>
+
+    <!-- Formulário -->
+    <section id="formulario">
+      <h2>5. Formulário</h2>
+      <form action="enviar" method="post">
+        <label for="name">Nome:</label>
+        <input type="text" name="name" id="name">
+
+        <label for="email">Gmail:</label>
+        <input type="email" name="email" id="email">
+
+        <label for="password">Senha:</label>
+        <input type="password" name="password" id="password" placeholder="Senha">
+
+        <label for="msg">Mensagem:</label>
+        <textarea name="msg" id="msg"></textarea>
+
+        <label for="city">Cidade:</label>
+        <select name="city" id="city">
+          <option value="fp">Florianópolis</option>
+          <option value="ph">Palhoça</option>
+          <option value="sj">São José</option>
+        </select>
+
+        <button type="submit">Enviar</button>
+      </form>
+    </section>
+
+    <!-- Iframe -->
+    <section>
+      <h2>6. Iframes</h2>
+      <p>Exemplo de iframe incorporando um site:</p>
+      <iframe src="https://www.nike.com.br/sc/jordan" frameborder="0"></iframe>
+    </section>
+  </main>
+
+  <!-- Rodapé -->
+  <footer>
+    <p>&copy; 2025 - Exemplo de HTML com Tema Jordan</p>
+  </footer>
+</body>
+</html>
