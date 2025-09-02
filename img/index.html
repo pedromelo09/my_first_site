@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=h, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+<!-- cabeçalho -->
+<header>
+    <h1>Bem-vindos ao Exemplo de Tags HTML</h1>
+    <nav>
+        <ul>
+            <li>Textos</li>
+            <li>Listas</li>
+            <li>Imagens</li>
+            <li>Tabelas</li>
+            <li>Formulários</li>
+        </ul>
+    </nav>
+</header>
+
+
+<!-- main -->
+<main>
+    <!-- Seção Textos -->
+<section class="textos">
+<h2>Textos e estruturas</h2>
+<p>
+    Este é um paragrafo simples com uma <strong> palavra em negrito</strong> e outra <em>itálico.</em>
+    Também podemos usar <b>negrito visual</b> e <i>itálico visual</i>.
+</p>
+<h3>Quebra de linha e linha horizontal</h3>
+<p>Texto antes do <br>quebra de linha</p>
+<hr>
+<h3>Exemplo de código</h3>
+<code>&lt;div&gt;&lt;/div&gt;</code>
+</section>
+
+<section>
+    <h2>2- Listas</h2>
+    <h3>Lista não ordenada</h3>
+    <ul>
+        <li>Arroz</li>
+        <li>Feijao</li>
+        <li>Nescafé</li>
+    </ul>
+    <h3>Lista ordenada</h3>
+    <ol>
+        <li>Arroz</li>
+        <li>Feijao</li>
+        <li>Nescafé</li>
+    </ol>
+</section>
+<section>
+    <h2>3. Imagens e Links</h2>
+    <a href="http://www.nike.com.br/?utm_source=google&utm_medium=cpc&utm_campaign=SN_NIKE-INST-ROAS&gad_source=1&gad_campaignid=17563577644&gbraid=0AAAAADob9lN48sECaLVyuaGhUS-E-YgUg&gclid=Cj0KCQjwwZDFBhCpARIsAB95qO0uN7hH4LoCG0SEznuwtv1yjyjYCKEfK0-yiyuXtQIlTmSsNblqmfYaApglEALw_wcB&utm_referrer=https://www.google.com/" target="_blank" rel="noopener noreferrer">
+        Um link para Nike</a>
+        <img src="image.png" alt="imagem de um Jordan Nike">
+</section>
+
+<section>
+    <h2>4. Tabelas</h2>
+    <table>
+        <thead>
+            <tr>
+                <th>Nome</th>
+                <th>Idade</th>
+                <th>Cidade</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>Pedro</td>
+                <td>16</td>
+                <td>Florianópolis</td>
+            </tr>
+            <tr>
+                <td>Eduarda</td>
+                <td>16</td>
+                <td>Florianópolis</td>
+            </tr>
+        </tbody>
+        <tfoot>
+            <tr>
+                <td colspan="3">Rodapé da tabela</td>
+            </tr>
+        </tfoot>
+    </table>
+</section>
+
+<section>
+    <h2>5- Formulário</h2>
+    <form action="enviar" method="post">
+<label for="name">Nome:</label>
+<input type="text" nome="name" id="name"/>
+
+<label for="email">Gmail:</label>
+<input type="email" nome="email" id="email"/>
+
+<label for="nome">Senha:</label>
+<input type="password" nome="password" id="password" placeholder="Senha"/>
+
+<label for="Mensagem">Mensagem</label>
+<textarea name="Mensagem" id="Mensagem"></textarea>
+
+<label for="Cidade">Cidade</label>
+<select name="Cidade" id="Cidade">
+<option value="fp">Florianópolis</option>
+<option value="ph">Palhoça</option>
+<option value="sj">São Jose</option>
+</select>
+
+<button type="submit">Enviar</button>
+    </form>
+</section>
+
+<section>
+    <h2>6- Iframes</h2>
+    <p>Exemplo do iframe incorporando um site:</p>
+    <iframe src="https://www.nike.com.br/sc/jordan" frameborder="0"></iframe>
+</section>
+</main>
+
+
+<!-- Rodapé -->
+<footer>
+    <p>&copy; 2025 - Exemplo de HTML para aula</p>
+</footer>
+</body>
